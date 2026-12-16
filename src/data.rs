@@ -51,6 +51,9 @@ pub struct GenerationModel {
 
 /// (id, short_name, active)
 pub const GENERATION_MODELS: &[(&str, &str, bool)] = &[
+    ("4fbee637-80bf-42d2-a97c-5fbf1df12b97", "Ming Image 0.2", true),
+    ("757aac6d-7d2d-41a5-9a62-24ae4f19353d", "Z-Image Turbo", true),
+    ("40d93dd0-a93d-476f-9d38-30e4107a9125", "ERNIE-Image Turbo", true),
     ("0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b", "FLUX.1", true),
     ("b6c1372f-31a7-457c-907c-d292a6ffef97", "Luna D.", true),
     ("fc06f6ab-ed14-4186-a7c0-aaec288d4f38", "22h D.", true),
